@@ -20,6 +20,7 @@ let modelLogos = {
 	'GPT-5': '/static/images/OpenAI-black-monoblossom.png',
 	'GPT-4.1 Mini': '/static/images/OpenAI-black-monoblossom.png',
   'GPT-6 Astra': '/static/images/OpenAI-black-monoblossom.png',
+  'GPT-6.2 Astra': '/static/images/OpenAI-black-monoblossom.png',
   'Claude 3.5 Sonnet': '/static/images/claude-ai-icon.png',
 	'Claude 3.7 Sonnet Thinking': '/static/images/claude-ai-icon.png',
 	'Claude 4 Sonnet Thinking': '/static/images/claude-ai-icon.png',
